@@ -1,11 +1,1 @@
-{
- "code": 28,
- "name": "3.7",
- "notes": [
-  "업데이트 내려받기 진행률(%) 표시",
-  "실패하면 이유 표시와 브라우저로 받기 추가",
-  "새 버전이 없을 때 업데이트 버튼이 보이던 문제 수정"
- ],
- "ad": "october-farmer-3.7.apk",
- "noad": "october-farmer-3.7-noad.apk"
-}
+{"code": 29, "name": "3.8", "notes": ["작물에 사과·살구 추가", "작물 선택을 드롭다운 메뉴로 변경", "경매가 품목에 살구 추가"], "ad": "october-farmer-3.8.apk", "noad": "october-farmer-3.8-noad.apk"}
