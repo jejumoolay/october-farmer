@@ -1,10 +1,11 @@
 {
- "code": 27,
- "name": "3.6",
+ "code": 28,
+ "name": "3.7",
  "notes": [
-  "업데이트 버튼을 제목 옆으로 이동",
-  "제목 옆에 앱 버전 표시"
+  "업데이트 내려받기 진행률(%) 표시",
+  "실패하면 이유 표시와 브라우저로 받기 추가",
+  "새 버전이 없을 때 업데이트 버튼이 보이던 문제 수정"
  ],
- "ad": "october-farmer-3.6.apk",
- "noad": "october-farmer-3.6-noad.apk"
+ "ad": "october-farmer-3.7.apk",
+ "noad": "october-farmer-3.7-noad.apk"
 }
